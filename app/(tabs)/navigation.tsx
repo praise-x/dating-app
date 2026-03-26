@@ -13,7 +13,7 @@ type Props = {
 
 const Navigation: React.FC<Props> = ({ activeTab, onTabPress }) => {
   return (
-    <View style={styles.navigationWrapper}>
+    <View >
          <View style={styles.navigationContainer}>
           {/* Home */}
           <TouchableOpacity onPress={() => onTabPress("home")}>
